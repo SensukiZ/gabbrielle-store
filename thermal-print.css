@@ -1,0 +1,115 @@
+/* GabBrielle Store — Xprinter XP-Q90EC (58 mm) receipt print layout */
+@media print {
+  @page {
+    size: 58mm auto;
+    margin: 0;
+  }
+
+  html, body {
+    width: 58mm !important;
+    min-width: 58mm !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #fff !important;
+    color: #000 !important;
+  }
+
+  body > * { display: none !important; }
+  body > .dialogback:has(.receipt) {
+    display: block !important;
+    position: static !important;
+    inset: auto !important;
+    width: 58mm !important;
+    min-width: 58mm !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    background: #fff !important;
+  }
+
+  .dialog:has(.receipt) {
+    display: block !important;
+    box-sizing: border-box !important;
+    width: 48mm !important;
+    max-width: 48mm !important;
+    min-width: 48mm !important;
+    max-height: none !important;
+    margin: 0 auto !important;
+    padding: 2mm 0 !important;
+    overflow: visible !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    background: #fff !important;
+  }
+
+  .dialog:has(.receipt) .actions { display: none !important; }
+  .receipt, .receipt * {
+    box-sizing: border-box !important;
+    color: #000 !important;
+    font-family: Arial, sans-serif !important;
+    text-shadow: none !important;
+  }
+  .receipt {
+    width: 48mm !important;
+    max-width: 48mm !important;
+    font-size: 9pt !important;
+    line-height: 1.25 !important;
+    overflow-wrap: anywhere !important;
+  }
+  .receipt h2 {
+    margin: 0 0 1mm !important;
+    font-size: 12pt !important;
+    line-height: 1.2 !important;
+    text-align: center !important;
+  }
+  .receipt .eyebrow,
+  .receipt-thanks,
+  .receipt-meta { text-align: center !important; }
+  .receipt .eyebrow { font-size: 7pt !important; margin: 0 0 1mm !important; }
+  .receipt-thanks { margin: 0 0 1mm !important; }
+  .receipt-meta { font-size: 7pt !important; margin: 1mm 0 2mm !important; }
+  .receipt-items { display: block !important; }
+  .receipt-item {
+    margin: 0 0 1.5mm !important;
+    padding: 0 !important;
+    break-inside: avoid !important;
+  }
+  .receipt-name {
+    margin: 0 0 .5mm !important;
+    font-size: 9pt !important;
+    line-height: 1.2 !important;
+    font-weight: 700 !important;
+  }
+  .receipt .line,
+  .receipt .line.receipt-item-detail {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: flex-start !important;
+    gap: 1mm !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    font-size: 8pt !important;
+    line-height: 1.2 !important;
+    break-inside: avoid !important;
+  }
+  .receipt .line > :first-child {
+    min-width: 0 !important;
+    overflow-wrap: anywhere !important;
+  }
+  .receipt .line > :last-child {
+    flex: 0 0 auto !important;
+    white-space: nowrap !important;
+  }
+  .receipt .hint { font-size: 8pt !important; margin: 0 !important; }
+  .receipt-divider {
+    margin: 2mm 0 1mm !important;
+    border-top: .2mm dashed #000 !important;
+  }
+  .receipt .receipt-total {
+    padding: 0 !important;
+    font-size: 10pt !important;
+    font-weight: 700 !important;
+  }
+}
